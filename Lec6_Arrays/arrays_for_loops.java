@@ -1,0 +1,13 @@
+package Lec6_Arrays;
+
+public class arrays_for_loops {
+
+    public static void main(String[] args) {
+        int[] numbers = new int[8];
+        for (int i = 0; i < 8; i++) {
+            numbers[i] = 2 * i;
+            System.out.print(numbers[i] + " ");
+        }
+        System.out.println();
+    }
+}
