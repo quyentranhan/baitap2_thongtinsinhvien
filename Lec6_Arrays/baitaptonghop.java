@@ -3,7 +3,7 @@ package Lec6_Arrays;
 import java.util.Scanner;
 import java.util.Arrays;
 
-public class baitap1 {
+public class baitaptonghop {
 
     public static void hienThiMang(int a[], int n) {
         for (int i = 0; i < n; i++) {
@@ -82,7 +82,7 @@ public class baitap1 {
         System.out.println();
         int tong = tongChiaHet(a, n);
         System.out.print("tong cac so chia het cho 3 va 5 la: " + tong);
-        System.out.println();
+        System.out.println( );
         System.out.print("mang sap xep tang dan: ");
         sapXepMangTang(a, n);
         hienThiMang(a, n);
